@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0049-group-anagrams) |
@@ -444,4 +445,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0075-sort-colors) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/ThirupatiSreedhar/Leet_cood/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
